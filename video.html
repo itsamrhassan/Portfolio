@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Film and video work by Amr Hassan.">
+  <title>Film &amp; Video — Amr Hassan</title>
+  <link rel="stylesheet" href="portfolio.css">
+  <script src="videos.js" defer></script>
+</head>
+<body class="dark">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="shell nav-row">
+      <a class="wordmark" href="./">Amr Hassan</a>
+      <nav class="segments" aria-label="Portfolio">
+        <a href="./#about">About</a>
+        <a href="./">Work</a>
+        <a href="video.html" aria-current="page">Video</a>
+      </nav>
+      <div class="nav-links">
+        <a href="Amr-Hassan-Resume.pdf">Résumé</a>
+        <a href="https://www.linkedin.com/in/amr-hassan-16bb0a231/">LinkedIn</a>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="shell">
+    <section class="intro video-intro" aria-labelledby="intro-title">
+      <div>
+        <h1 id="intro-title">Film &amp; Video</h1>
+        <p>I direct, shoot, and edit video for clients, community projects, and training.</p>
+        <a class="contact" href="https://www.linkedin.com/in/amr-hassan-16bb0a231/">Get in touch <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-art"><img src="camera.webp" alt="" width="300" height="300"></div>
+    </section>
+    <section class="section" aria-labelledby="films-title" data-video-gallery>
+      <h2 id="films-title">Selected Films</h2>
+      <div class="empty-film" data-video-empty>
+        <div class="film-frame" aria-hidden="true"><span class="frame-corner"></span><span class="film-aperture"></span></div>
+        <p>Showreel coming soon</p>
+      </div>
+      <div class="work-grid video-grid" data-video-grid hidden></div>
+      <template data-video-template>
+        <article class="film-card">
+          <button class="film-play" type="button" data-video-play>
+            <span class="film-still" data-video-still></span>
+            <span class="play-icon" aria-hidden="true"></span>
+          </button>
+          <div class="film-player" data-video-player hidden></div>
+          <div class="film-info">
+            <div><h3 data-video-title></h3><p data-video-credit></p></div>
+            <a data-video-link>Watch on YouTube ↗</a>
+          </div>
+        </article>
+      </template>
+    </section>
+  </main>
+  <footer class="footer shell"><a href="./">Amr Hassan</a></footer>
+</body>
+</html>
