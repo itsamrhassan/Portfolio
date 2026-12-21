@@ -54,6 +54,7 @@ h1 { max-width: 640px; font-size: 40px; line-height: 1.1; letter-spacing: -.045e
 .intro p { max-width: 58ch; margin-top: 24px; color: var(--muted); font-size: 15px; font-weight: 500; }
 .hero-art { display: grid; place-items: center; aspect-ratio: 1; }
 .hero-art img { display: block; width: 100%; max-width: 264px; height: auto; }
+.hero-art .hero-portrait { aspect-ratio: 1; object-fit: cover; object-position: center 88%; filter: grayscale(1); }
 .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 28px 0 0; }
 .tags li { padding: 5px 13px; background: var(--chip); border-radius: 40px; font-size: 13px; font-weight: 550; }
 .section h2 { margin-bottom: 36px; font-size: 36px; font-weight: 650; line-height: 1.2; letter-spacing: -.045em; }
