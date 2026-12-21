@@ -1,0 +1,33 @@
+.career-home { background: #f7f6f0; color: #182721; }
+.career-home h1, .career-home h2, .career-home h3 { text-wrap: balance; }
+.career-home a:focus-visible { outline-color: #1a6150; }
+.career-header { border-bottom: 1px solid #d9ded5; }
+.career-nav { display: flex; justify-content: space-between; align-items: center; gap: .8rem 1.5rem; padding-block: 1rem; flex-wrap: wrap; }
+.career-nav nav { display: flex; flex-wrap: wrap; gap: .25rem 1.2rem; }
+.career-nav a { text-decoration: none; padding-block: .35rem; }
+.career-nav a:hover { text-decoration: underline; text-underline-offset: .25em; }
+.career-nav .brand { font-weight: 800; letter-spacing: -.035em; font-size: 1.2rem; }
+.career-hero { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); align-items: center; gap: clamp(1.75rem, 6vw, 5rem); padding-block: clamp(3rem, 9vw, 7.5rem); }
+.career-home .eyebrow { font-size: .78rem; font-weight: 800; letter-spacing: .095em; text-transform: uppercase; color: #3d5b4d; }
+.career-home h1 { font-size: clamp(2.5rem, 5.6vw, 4.75rem); line-height: .99; margin-block: .85rem 1.25rem; }
+.career-home .lede { font-size: clamp(1.05rem, 2vw, 1.35rem); max-width: 43ch; color: #415249; }
+.career-actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.65rem; }
+.career-actions a { display: inline-flex; align-items: center; gap: .4rem; min-height: 46px; padding: .65rem .95rem; text-decoration: none; border: 1px solid #7e9587; border-radius: .45rem; font-weight: 700; }
+.career-actions .primary-action { background: #234e3e; color: #fff; border-color: #234e3e; }
+.career-actions .primary-action:hover { background: #153b2d; }
+.career-actions .secondary-action:hover { background: #e6ede3; }
+.field-note { background: #e3ebdf; border-left: .24rem solid #618370; border-radius: 0 .75rem .75rem 0; padding: clamp(1.2rem, 3vw, 2rem); }
+.field-question { font-size: clamp(1.35rem, 2.5vw, 2rem); line-height: 1.13; letter-spacing: -.035em; font-weight: 780; margin-block: .65rem; }
+.field-note a, .proof a { display: inline-block; margin-top: 1rem; font-weight: 700; }
+.career-home h2 { font-size: clamp(1.65rem, 4vw, 2.75rem); letter-spacing: -.047em; line-height: 1.08; margin-block: .48rem 1.25rem; }
+.proof-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+.proof { border: 1px solid #d9ded5; background: #fffdf8; padding: clamp(1.15rem, 3vw, 2rem); border-radius: .75rem; }
+.proof h3 { font-size: 1.3rem; margin-block: .4rem .65rem; }
+.buyer-guide, .career-about { margin-top: clamp(2.6rem, 7vw, 5.25rem); border-top: 1px solid #cfd9cd; padding-top: 1.75rem; }
+.guide-list { display: grid; gap: 1.1rem; max-width: 72ch; }
+.guide-list dt { font-weight: 800; }
+.guide-list dd { margin: .25rem 0 0; }
+.career-about p + p { margin-top: .7rem; max-width: 66ch; }
+.career-home main a { text-underline-offset: .22em; }
+@media (max-width: 760px) { .career-hero, .proof-grid { grid-template-columns: minmax(0,1fr); } }
+@media (max-width: 380px) { .career-nav nav { width: 100%; } }
