@@ -1,5 +1,7 @@
 // Add your projects here. The poster is an optional path to a local image.
 const videoProjects = [
+  {"title":"LA Fitness Gym Tour","url":"https://www.youtube.com/embed/ZWDeIDWuJUE","credit":"Content strategy and video production · Created for LA Fitness’s Instagram and shared internationally"},
+  {"title":"LA Fitness Workout Reel","url":"https://www.youtube.com/embed/pCBqRiOeZJ0","credit":"Content strategy and video production · Created for LA Fitness’s Instagram and shared internationally"},
   { title: "Portfolio Film", url: "https://www.youtube.com/embed/f1yPA7VKXdY" },
   // {
   //   title: "My showreel",
