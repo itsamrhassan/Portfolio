@@ -1,5 +1,6 @@
 // Add your projects here. The poster is an optional path to a local image.
 const videoProjects = [
+  { title: "UTM Campus 2024 — 3D Drone Tour", url: "https://www.youtube.com/embed/YOaSmN_YIGA", credit: "Aerial campus tour · University of Toronto Mississauga" },
   {"title":"LA Fitness Reformer Pilates Release","url":"https://www.youtube.com/embed/UNz1Ch7noBQ","credit":"Content strategy and video production · Created for LA Fitness"},
   {"title":"LA Fitness Pilates with Ashley","url":"https://www.youtube.com/embed/kiq3FGuGaEg","credit":"Content strategy and video production · Created for LA Fitness"},
   {"title":"LA Fitness Gym Tour","url":"https://www.youtube.com/embed/ZWDeIDWuJUE","credit":"Content strategy and video production · Created for LA Fitness’s Instagram and shared internationally"},
